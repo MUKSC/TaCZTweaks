@@ -18,9 +18,6 @@ The config file will be migrated automatically; this version should serve as a d
 - More attributes (suggestions welcome!)
 - More commands (suggestions welcome!)
 
-### Changes Over 3.0.0-alpha.11
-- Added a new `disableWhileMovingProne` option
-- Fixed an issue where bullets stop interacting with anything if TaCZ's Sable compat option is enabled while Sable is present
-- Fixed third-person muzzle flashes looking wrong in some cases when the `thirdPersonGunRenderingFix` option is enabled
-- Fixed `replace_with` in bullet interactions not working correctly
-- Fixed the `constant` and `whizz` sounds not playing when the bullet hits a block or an entity in the same tick
+### Changes Over 3.0.0-alpha.12
+- Added the missing translation for the RPS gun stat
+- Fixed bullet collisions when TaCZ's Sable Compatibility option is enabled 
