@@ -128,7 +128,7 @@ object BulletRayTracer {
             result = operation(args.copy(context = newContext))
         }
 
-        return result
+        return handle(args.context, result, null) ?: result
     }
 
     private fun getBullet(context: ClipContext): EntityKineticBullet? {
