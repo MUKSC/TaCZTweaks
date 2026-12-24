@@ -238,6 +238,7 @@
   "tacztweaks.attribute.capability.refitting": "Refitting",
   "tacztweaks.attribute.handling.shoot_while_sprinting": "Shoot While Sprinting",
   "tacztweaks.attribute.handling.sprint_while_reloading":"Sprint While Reloading",
+  "tacztweaks.property_diagrams.rps": "RPS",
   "tacztweaks.commands.refill_ammo.success.single": "Refilled ammo for %1$s",
   "tacztweaks.commands.refill_ammo.success.multiple": "Refilled ammo for %1$s players",
   "tacztweaks.datapack.bullet_sounds.sound_physics_missing": "Sound Physics Remastered is required for some of the installed packs to fully function, but it is not currently installed.",

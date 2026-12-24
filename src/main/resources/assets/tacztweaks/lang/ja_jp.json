@@ -238,6 +238,7 @@
   "tacztweaks.attribute.capability.refitting": "カスタマイズ",
   "tacztweaks.attribute.handling.shoot_while_sprinting": "ダッシュ中の射撃",
   "tacztweaks.attribute.handling.sprint_while_reloading":"ダッシュ中のリロード",
+  "tacztweaks.property_diagrams.rps": "RPS",
   "tacztweaks.commands.refill_ammo.success.single": "%1$sの弾薬を補充しました",
   "tacztweaks.commands.refill_ammo.success.multiple": "%1$s人のプレイヤーの弾薬を補充しました",
   "tacztweaks.datapack.bullet_sounds.sound_physics_missing": "インストールされている一部のパックの完全な動作のためにはSound Physics Remasteredが必要ですが、現在インストールされていません。",
